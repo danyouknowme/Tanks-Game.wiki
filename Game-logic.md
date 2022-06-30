@@ -5,3 +5,12 @@ The player has 4 hp and 4 enemies with 2 hp. The number of enemies and player hp
 
 ## PvP
 Both 2 players are having 100 hp and decrease by the bullet dmg that gets hit. And, both players can shoot to destroy a bullet from the opponent and brick tile.
+
+## Control
+| Control     | Player 1    | Player 2    |
+| ----------- | :---------: | :---------: |
+| Go North    | W           | Up          |
+| Go South    | S           | Down        |
+| Go East     | D           | Right       |
+| Go West     | A           | Left        |
+| Shoot       | Spacebar    | Enter       |
