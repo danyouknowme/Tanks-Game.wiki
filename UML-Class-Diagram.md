@@ -1,1 +1,1 @@
-[[https://github.com/danyouknowme/Tanks-Game/blob/main/Tank-UML-Class-Diagram.png|alt=Tank UML Class Diagram]
+[[https://github.com/danyouknowme/Tanks-Game/blob/main/Tank-UML-Class-Diagram.png|alt=Tank UML Class Diagram]]
